@@ -2,7 +2,7 @@ from datetime import datetime, timezone
 from typing import Any
 
 from ai.prompts.prompt_handler import get_prompt
-from ai.providers.ollama import llm
+from ai.providers import llm
 from schemas.match import MatchAnalysis
 
 current_date = datetime.now(timezone.utc).date().isoformat()

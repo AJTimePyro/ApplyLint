@@ -51,7 +51,7 @@ Detailed documentation for each stage of the pipeline:
 
 ## Tech Stack
 
-* **AI & Orchestration:** LangGraph, LangChain, Ollama
+* **AI & Orchestration:** LangGraph, LangChain, Ollama or any OpenAI-compatible API
 * **Backend:** FastAPI, Python 3.10+, SQLAlchemy, aiosqlite, Alembic
 * **Frontend:** Angular 22, Tailwind CSS, Spartan UI
 * **Streaming:** Server-Sent Events (SSE) for live node updates
@@ -64,7 +64,7 @@ Detailed documentation for each stage of the pipeline:
 
 * Python 3.10+
 * Node.js (tested on v24.19.0) and npm
-* [Ollama](https://ollama.com/) running locally
+* Either [Ollama](https://ollama.com/) running locally, or an API key for an OpenAI-compatible provider (e.g. [Groq](https://console.groq.com/))
 
 ### 1. Backend Setup
 
